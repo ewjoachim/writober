@@ -31,10 +31,9 @@ repos:
         types: [markdown]
         language: python
 
-      # zizmor is not a project dependency, so run it as a one-off tool.
       - id: zizmor
         name: zizmor
-        entry: uvx zizmor@1.28.0 --no-progress --fix=all
+        entry: uv run --group lint zizmor --no-progress --fix=all
         language: system
         types: [yaml]
         files: (\.github/(workflows/.*|dependabot\.ya?ml))|(action\.ya?ml)$
